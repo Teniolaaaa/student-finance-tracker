@@ -1,0 +1,47 @@
+[
+  {
+    "id": "txn_001",
+    "description": "Lunch at cafeteria",
+    "amount": 12.50,
+    "category": "Food",
+    "date": "2025-10-01",
+    "createdAt": "2025-10-01T12:00:00",
+    "updatedAt": "2025-10-01T12:00:00"
+  },
+  {
+    "id": "txn_002",
+    "description": "Monthly rent",
+    "amount": 150.00,
+    "category": "Rent",
+    "date": "2025-10-02",
+    "createdAt": "2025-10-02T09:30:00",
+    "updatedAt": "2025-10-02T09:30:00"
+  },
+  {
+    "id": "txn_003",
+    "description": "Bike to university",
+    "amount": 2.50,
+    "category": "Transport",
+    "date": "2025-10-03",
+    "createdAt": "2025-10-03T08:00:00",
+    "updatedAt": "2025-10-03T08:00:00"
+  },
+  {
+    "id": "txn_004",
+    "description": "Lunch with friends",
+    "amount": 10.00,
+    "category": "Food",
+    "date": "2025-10-04",
+    "createdAt": "2025-10-04T12:30:00",
+    "updatedAt": "2025-10-04T12:30:00"
+  },
+  {
+    "id": "txn_005",
+    "description": "Printing assignments",
+    "amount": 5.20,
+    "category": "School Supplies",
+    "date": "2025-10-05",
+    "createdAt": "2025-10-05T10:15:00",
+    "updatedAt": "2025-10-05T10:15:00"
+  }
+]
