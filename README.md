@@ -56,6 +56,19 @@ student-finance/
 
 - Skip-link to jump to main content.
 - ARIA roles and live regions for dashboard and import messages.
+- ## Demo Video
+
+The following video demonstrates the app functionality. No narration is included, but the captions and visual cues show all required features:
+
+1. **Navigation & Keyboard Flow** – Using Tab and Enter to navigate forms, table, and dashboard.
+2. **Add/Edit/Delete Records** – Shows validation rules, inline editing, and delete confirmation.
+3. **Sorting & Regex Search** – Sorting table columns and using regex search with highlighted matches.
+4. **Stats & Cap/Target** – Total records, spending cap, and ARIA live messages are displayed.
+5. **Import/Export JSON** – Export data, clear table, and re-import successfully.
+6. **Responsive Layout** – Demonstrates mobile, tablet, and desktop layouts.
+
+[Watch the Demo Video] https://youtu.be/u3GfwGejzYY
+
 
 ---
 
